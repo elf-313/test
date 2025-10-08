@@ -1,0 +1,11 @@
+{
+  "target_url": "https://example.com/dashboard",
+  "login_url": "https://example.com/login",
+  "refresh_interval_seconds": 60,
+  "browser": "chrome",
+  "username": "user@example.com",
+  "password": "p@ssw0rd",
+  "username_selector": "input[name='email']",
+  "password_selector": "input[name='password']",
+  "submit_selector": "button[type='submit']"
+}
